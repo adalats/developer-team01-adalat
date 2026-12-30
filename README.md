@@ -34,3 +34,23 @@ To practice Git and GitHub fundamentals, including repository management, branch
 
 This project follows a Git-based workflow using separate feature branches and pull requests.
 
+\## Technologies
+
+
+
+\- Git
+
+\- GitHub
+
+\- Bash
+
+\- Markdown
+
+
+
+\## Project Status
+
+
+
+Currently in development.
+
